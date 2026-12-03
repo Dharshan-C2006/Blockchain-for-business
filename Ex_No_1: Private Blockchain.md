@@ -1,10 +1,10 @@
 
-EX.NO-1
-CREATING A PRIVATE DATE: BLOCKCHAIN
-AIM
+# EX.NO-1
+# CREATING A PRIVATE DATE: BLOCKCHAIN
+### AIM
 To create a Private Blockchain and to add nodes, create accounts, transfer Ether into it by creating
 and deploying Smart contract.
-PROCEDURE
+### PROCEDURE
 
 ```
 1.Go to https //geth.ethereum.org/ and download the software for windows. While installing select
@@ -113,10 +113,13 @@ return name;
 }
 ```
 OUTPUT
+<img width="1916" height="910" alt="Screenshot 2026-11-02 085452" src="https://github.com/user-attachments/assets/9f767f76-5bd0-463e-a4c2-199273e09ff3" />
+
+
 # Deploying Transaction in Remix
 7
 # Contract Creation Output in Command Prompt
 <img width="1180" height="492" alt="image" src="https://github.com/user-attachments/assets/fc0eaa31-1340-4c3e-8410-3ca49a1f4dcd" />
 
-RESULT: Thus, the Private Blockchain is created, nodes are added with accounts, and Ether is transferred
+## RESULT: Thus, the Private Blockchain is created, nodes are added with accounts, and Ether is transferred
 into it by creating and deploying Smart contract successfully
